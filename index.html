@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal webpage of a CSI205TC Networking and Distributed Computing student at XJTLU." />
+  <title>Student Portfolio | CSI205TC</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌐</text></svg>" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="nav__brand" href="#top">CSI205TC<span>.</span></a>
+      <button class="nav__toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle dark mode">🌙</button>
+      <ul class="nav__links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="hero__eyebrow">Xi'an Jiaotong-Liverpool University</p>
+      <h1 class="hero__title">Networking &amp; Distributed Computing</h1>
+      <p class="hero__subtitle">
+        <span id="typed"></span><span class="caret">|</span>
+      </p>
+      <p class="hero__text">
+        A personal portfolio built for the CSI205TC coursework. It documents my work on
+        socket programming, Hadoop and Spark, network measurement and distributed data processing.
+      </p>
+      <div class="hero__actions">
+        <a class="button button--primary" href="#projects">View projects</a>
+        <a class="button" href="#contact">Get in touch</a>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <h2 class="section__title">About</h2>
+      <div class="section__body">
+        <p>
+          I am an undergraduate student at XJTLU studying networking and distributed systems.
+          My current focus is on how data moves between machines: TCP/IP behaviour, packet-level
+          analysis with Wireshark, and large-scale processing with the MapReduce model.
+        </p>
+        <p>
+          This page is served by GitHub Pages, which means it is delivered from a CDN over
+          HTTPS. That makes it a convenient target for the network measurements in Question 2:
+          DNS resolution, TCP and TLS handshakes, RTT, and the route taken across the internet.
+        </p>
+        <dl class="facts">
+          <div><dt>Name</dt><dd>Yihan Lu</dd></div>
+          <div><dt>Student ID</dt><dd>2017084906</dd></div>
+          <div><dt>Module</dt><dd>CSI205TC Networking and Distributed Computing</dd></div>
+          <div><dt>Focus</dt><dd>TCP/IP · Hadoop · Spark · Network analysis</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <h2 class="section__title">Skills</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Socket programming</h3>
+          <p>TCP and UDP servers and clients in Python, custom framing, flow and loss handling.</p>
+          <div class="bar"><span style="width: 85%"></span></div>
+        </article>
+        <article class="card">
+          <h3>Packet analysis</h3>
+          <p>Capturing and interpreting traffic with Wireshark and tshark: handshakes, retransmissions, DNS.</p>
+          <div class="bar"><span style="width: 75%"></span></div>
+        </article>
+        <article class="card">
+          <h3>Hadoop &amp; Spark</h3>
+          <p>HDFS, MapReduce, Spark RDD/DataFrame APIs and MLlib on a four-node cluster.</p>
+          <div class="bar"><span style="width: 80%"></span></div>
+        </article>
+        <article class="card">
+          <h3>Python &amp; Java</h3>
+          <p>Data pipelines, MapReduce from scratch, ML workflows.</p>
+          <div class="bar"><span style="width: 88%"></span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2 class="section__title">Projects</h2>
+      <div class="timeline">
+        <article class="timeline__item">
+          <span class="timeline__tag">Q1</span>
+          <h3>TCP vs UDP video streaming</h3>
+          <p>Two socket applications that stream an MP4 file, compared on throughput, reliability and
+             packet-level behaviour captured in Wireshark.</p>
+        </article>
+        <article class="timeline__item">
+          <span class="timeline__tag">Q2</span>
+          <h3>This website</h3>
+          <p>Deployed on GitHub Pages and used as the target for DNS, ping, traceroute and TLS analysis.</p>
+        </article>
+        <article class="timeline__item">
+          <span class="timeline__tag">Q3</span>
+          <h3>MapReduce from scratch</h3>
+          <p>A pure-Python implementation of the map, shuffle and reduce stages with no framework.</p>
+        </article>
+        <article class="timeline__item">
+          <span class="timeline__tag">Q4</span>
+          <h3>Word count: Hadoop vs Spark</h3>
+          <p>The same dataset processed by Hadoop MapReduce and Apache Spark, compared on code
+             complexity and execution time.</p>
+        </article>
+        <article class="timeline__item">
+          <span class="timeline__tag">Q5</span>
+          <h3>Machine learning with Spark MLlib</h3>
+          <p>A full ML pipeline: preprocessing, training, prediction and evaluation on a distributed cluster.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2 class="section__title">Contact</h2>
+      <div class="section__body">
+        <p>Reach me through the university mail system or GitHub.</p>
+        <ul class="links">
+          <li><a href="https://github.com/">GitHub</a></li>
+          <li><a href="https://www.xjtlu.edu.cn/">XJTLU</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> CSI205TC coursework · Built with HTML, CSS and JavaScript · Hosted on GitHub Pages</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
